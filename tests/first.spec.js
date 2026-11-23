@@ -9,5 +9,5 @@ test('My first Playwright test', async ({ page }) => {
 });
 
 
-//using gui extension in vs code - didnt get
+
 
