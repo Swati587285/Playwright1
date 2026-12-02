@@ -1,4 +1,4 @@
-import { test, chromium } from '@playwright/test';
+import { test, chromium, expect} from '@playwright/test';
 
 test('Page Handling', async () => {
 
@@ -55,4 +55,20 @@ test('Amazon Page Navigation', async () => {
 
     await browser.close();
 
+});
+
+
+//new tab
+test('Handle a new tab', async ({ page }) => {
+  await page.goto('https://the-internet.herokuapp.com/windows');
+
+  const popupPromise = page.waitForEvent('popup');
+
+  await page.getByText('Click Here').click();
+
+  const popup = await popupPromise;
+
+  await expect(popup).toHaveURL(/\/windows\/new/);
+
+  await expect(popup.locator('h3')).toHaveText('New Window');
 });

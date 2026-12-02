@@ -8,14 +8,16 @@ test('Maximize Browser', async () => {
     });
 
     const context = await browser.newContext({
-        viewport: null
+        viewport: null,
+        deviceScaleFactor: undefined
+
     });
 
     const page = await context.newPage();
 
     await page.goto('https://www.google.com');
 
-    await page.waitForTimeout(5000);
+    await page.waitForTimeout(3000);
 
     await browser.close();
 
