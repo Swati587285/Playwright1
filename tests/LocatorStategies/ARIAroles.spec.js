@@ -1,6 +1,6 @@
 import { test, expect, chromium } from '@playwright/test';
 
-test('ARIA Roles - getByRole', async () => {
+test('ARIA Roles ', async () => {
 
     const browser = await chromium.launch({
         headless: false

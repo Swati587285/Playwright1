@@ -65,6 +65,7 @@ test('Type Method', async ({ page }) => {
     await page.goto('https://opensource-demo.orangehrmlive.com/');
     const username = page.locator('input[name="username"]');
     await username.type('Admin');
+    await username.type('test');
     await page.waitForTimeout(2000);
     const password = page.locator('input[name="password"]');
     await password.type('admin123');

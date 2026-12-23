@@ -6,12 +6,12 @@ test('File Upload using Absolute Path', async ({ page }) => {
     const uploadFile = page.locator('#file-upload');
 
     // Upload single file
-    // await uploadFile.setInputFiles('C:/Users/swatik/Desktop/WoodWing/test/subfolder/images.jpg');
-    // Upload multiple files
-    //     await uploadFile.setInputFiles([
-    //     'C:/Users/swatik/Desktop/WoodWing/test/subfolder/images.jpg',
-    //     'C:/Users/swatik/Desktop/WoodWing/test/subfolder/images12.jpg'
-    // ]);
+    await uploadFile.setInputFiles('C:/Users/swatik/Desktop/WoodWing/test/subfolder/images.jpg');
+    //Upload multiple files
+        await uploadFile.setInputFiles([
+        'C:/Users/swatik/Desktop/WoodWing/test/subfolder/images.jpg',
+        'C:/Users/swatik/Desktop/WoodWing/test/subfolder/images12.jpg'
+    ]);
 
     //File Upload Using Buffer (Without Creating a Physical File)
         await uploadFile.setInputFiles({

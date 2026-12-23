@@ -21,4 +21,3 @@ test('View Port', async () => {
 
     await browser.close();
 });
-

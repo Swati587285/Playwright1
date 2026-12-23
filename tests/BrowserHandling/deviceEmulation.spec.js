@@ -8,9 +8,8 @@ test('Pixel 5 Mobile Emulation', async ({ page }) => {
 
     console.log('Viewport:', page.viewportSize());
 
-    await page.waitForTimeout(5000);
+    // await page.waitForTimeout(5000);
 
     await expect(page).toHaveTitle(/Google/);
 
 });
-
